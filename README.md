@@ -10,35 +10,20 @@ private repository.
 
 ## Download
 
-Grab the latest build from the [**Releases**](https://github.com/Boss-PC-Solutions/BalanceTrax-releases/releases/latest) page.
+### [Download BalanceTrax](https://bosspc.com/balancetrax/download.html)
 
-| File | Platform |
-|------|----------|
-| `BalanceTrax-vX.Y.Z-win-x64.msi` | Windows 10/11 (x64) — per-user installer, no admin required |
-| `BalanceTrax-vX.Y.Z-osx-arm64.zip` | macOS on Apple Silicon |
+That page always has the newest version, with a button for each computer:
 
-No .NET runtime installation is required — everything needed to run is bundled.
+- **Windows 10 or 11**
+- **Mac with Apple Silicon** (M1 or later)
+- **Mac with an Intel processor**
 
-## Install
+It also has the steps to install it, and the warnings Windows and macOS show the first time. Nothing else
+needs to be installed first.
 
-### Windows
-
-1. Download `BalanceTrax-vX.Y.Z-win-x64.msi` from the latest release.
-2. Run the installer — BalanceTrax is added to your Start Menu. It installs per-user, so no
-   administrator prompt appears.
-3. If Windows SmartScreen appears, click **More info → Run anyway**. The app is not yet code-signed.
-4. On first launch the app creates your encrypted database and walks you through setup.
-
-### macOS
-
-1. Download `BalanceTrax-vX.Y.Z-osx-arm64.zip` from the latest release and unzip it.
-2. Drag `BalanceTrax.app` to your Applications folder.
-3. **Right-click the app and choose Open**, then confirm. The build is not signed or notarized, so
-   Gatekeeper shows an "unidentified developer" warning on first launch — double-clicking will simply
-   refuse to open it. You only need to do this once.
-4. On first launch the app creates your encrypted database and walks you through setup.
-
-Apple Silicon only. There is no Intel (x64) macOS build.
+Looking for an older version? Every one is under
+[Releases](https://github.com/Boss-PC-Solutions/BalanceTrax-releases/releases). If a version's files are
+hidden, click **Assets** beneath it.
 
 ## About BalanceTrax
 
